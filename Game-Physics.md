@@ -1,6 +1,6 @@
 # Game Physics
 ## Basic game physics concepts:
-**Materials** are the most basic level of inanimate object in the game. Materials are assigned physical properties such as durability, melting/boiling point, color (maybe override-able as needed?), density, and hardness(?). Examples: wood, water, sand, carrot, flesh(?). Some materials are described by size (a block of wood); others are described by quantity (a handful of sand, a bucket of water).
+**Materials** are the most basic level of inanimate object in the game. Materials are assigned physical properties such as durability, melting/boiling point, color (maybe override-able as needed?), density, flammability, and hardness(?). Examples: wood, water, sand, carrot, flesh(?). Some materials are described by size (a block of wood); others are described by quantity (a handful of sand, a bucket of water).
 
 Entities are made out of materials. They have their own properties such as dimensions (or just general size), mass, and volume, and they also have a **composition**. The **composition** is a list of materials with weighted percentages (and some sort of homogeneity?); any physical properties of a material will be inherited by the **object**.
 
