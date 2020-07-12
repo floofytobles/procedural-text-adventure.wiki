@@ -1,4 +1,4 @@
-# ## Game Physics
+# Game Physics
 ## Basic game physics concepts:
 **Materials** are the most basic level of physical object in the game. Materials are assigned physical properties such as durability, melting/boiling point, color(?), density, and hardness(?).
 
