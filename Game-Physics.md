@@ -9,8 +9,9 @@ When a body executes an intent in the world, some sort of check is made to deter
 Example:
 You are in the alley next to the inn. There is a bird, a barrel, and a pile of trash.
 >kick barrel
-[First, the game makes a **check** to see what force the player applies, using their base ability to perform actions such as a kick, the strength of their leg, any other stats which may modify a kick (special Boots of Kicking, high martial arts skill, etc), and possibly a randomness factor. The output of this check is a **force**(?). Second, the game makes a **check** to see how much force the barrel can withstand/what happens to it when this much force is applied.]
-The barrel topples over, and you hear the sound of sloshing liquid inside.
+
+First, the game makes a **check** to see what force the player applies, using their base ability to perform actions such as a kick, the strength of their leg, any other stats which may modify a kick (special Boots of Kicking, high martial arts skill, etc), and possibly a randomness factor. The output of this check is a **force**(?). Second, the game makes a **check** to see how much force the barrel can withstand/what happens to it when this much force is applied.
+>The barrel topples over, and you hear the sound of sloshing liquid inside.
 
 
 
